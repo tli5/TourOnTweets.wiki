@@ -4,8 +4,11 @@ Ever wondering seeing what people are thinking on the other side of the globe wi
 # Instructions:
 
 Simply type in any key word you are interested in
+![key-word](https://drive.google.com/file/d/0BwRASkt_ViDaWEk1Z2RFeVd5RHM/view?usp=sharing)
+
 
 Then open our map panel and click on anywhere on earth you want to hear what people are tweeting about currently
+![map-panel](https://drive.google.com/file/d/0BwRASkt_ViDaWWU5TTNGTlh2cEk/view?usp=sharing)
 
 Click **Fetch Tweets** button, done!
 
