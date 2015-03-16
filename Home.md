@@ -1,1 +1,13 @@
-Welcome to the TourOnTweets wiki!
+Ever wondering seeing what people are thinking on the other side of the globe with a single click? Now you have it! [TourOnTweets](https://tourontweets.herokuapp.com/)
+
+Simply type in any key word you are interested in
+
+Then open our map panel and click on anywhere on earth you want to hear what people are tweeting about currently
+
+Click **Fetch Tweets** button, done!
+
+Currently the app only has one RESTful API endpoint. 
+/tweets 
+The parameters that can be passed to this endpoint are:
+**geo** _(in format "lng1, lat1, lng2, lat2")_ where (lng1, lat1) and (lng2, lat2) will be the two geo-coordinates of the diagonal of the a rectangle on earth, representing the range from which the app will listen for tweets
+**key** _(any string you are interested in)_ represents the key word to search from the Twitter Stream API.
