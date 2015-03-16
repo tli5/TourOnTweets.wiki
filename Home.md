@@ -1,10 +1,16 @@
 Ever wondering seeing what people are thinking on the other side of the globe with a single click? Now you have it! [TourOnTweets](https://tourontweets.herokuapp.com/)
 
+
+# Instructions:
+
 Simply type in any key word you are interested in
 
 Then open our map panel and click on anywhere on earth you want to hear what people are tweeting about currently
 
 Click **Fetch Tweets** button, done!
+
+
+# RESTful API:
 
 Currently the app only has one RESTful API endpoint. 
 /tweets 
