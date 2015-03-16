@@ -23,4 +23,5 @@ The parameters that can be passed to this endpoint are:
 
 **key** _(any string you are interested in)_ represents the key word to search from the Twitter Stream API.
 
-
+# Front End
+front end development was mostly managed using Angular JS. The tweets list is populated using ng-repeat with one controller. 
