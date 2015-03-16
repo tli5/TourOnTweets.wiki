@@ -5,9 +5,11 @@ Ever wondering seeing what people are thinking on the other side of the globe wi
 
 Simply type in any key word you are interested in
 
+![type](http://i.imgur.com/Cdt91TC.png)
 
 Then open our map panel and click on anywhere on earth you want to hear what people are tweeting about currently
 
+![map-panel](http://i.imgur.com/Bpm320k.png)
 
 Click **Fetch Tweets** button, done!
 
