@@ -27,6 +27,11 @@ The parameters that can be passed to this endpoint are:
 
 **key** _(any string you are interested in)_ represents the key word to search from the Twitter Stream API.
 
+**example** 
+if you are looking for tweets talking about sugar nearby -73.68,42.73, simply put:
+
+`https://tourontweets.herokuapp.com/tweets?geo=-74.68,41.73,-72.68,43.73&key=sugar`
+
 # Technology Stack
 **Front-End**
 development was mostly managed using Angular JS. 
